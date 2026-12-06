@@ -8,6 +8,10 @@ updates:
     labels:
       - "dependencies"
       - "maven"
+    # Weld is locked: no version update is proposed until the library is
+    # verified against the new Weld line.
+    ignore:
+      - dependency-name: "org.jboss.weld:weld-junit5"
 
   - package-ecosystem: "github-actions"
     directory: "/"
