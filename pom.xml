@@ -62,7 +62,7 @@
         <mockito.version>5.25.0</mockito.version>
         <assertj.version>3.27.7</assertj.version>
         <weld-junit5.version>5.0.3.Final</weld-junit5.version>
-        <smallrye-config.version>4.3.0</smallrye-config.version>
+        <smallrye-config.version>4.3.1</smallrye-config.version>
         <testcontainers.version>2.0.5</testcontainers.version>
         <rest-assured.version>7.0.1</rest-assured.version>
     </properties>
